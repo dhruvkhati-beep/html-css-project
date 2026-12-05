@@ -70,15 +70,24 @@ border-radius: 50px;
   column-gap: 9px;
   row-gap: 40px;
 }
-@media (max-width=600px) {
+/*mobile*/
+@media (max-width: 600px) {
     .grid-div{
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
-}
-@media(min-width=1000px) {
+}  
+
+/*laptop*/
+@media(min-width: 601px) and (max-width: 999px) { 
      .grid-div{
         grid-template-columns: 1fr 1fr 1fr;}
      }
+     /*desktop*/
+@media(min-width: 1400px){
+    .grid-div{
+        grid-template-columns: repeat(5, 1fr);;
+    }
+}
 .DHRUV{
     margin-top: 30px;
     color: rgb(249, 253, 253);
